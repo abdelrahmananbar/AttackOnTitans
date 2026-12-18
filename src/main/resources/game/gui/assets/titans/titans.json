@@ -1,0 +1,106 @@
+{
+  "pure": {
+    "cell": 256,
+    "anchor": [
+      87.0,
+      235.5
+    ],
+    "height": 182.9,
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4
+      },
+      "walk": {
+        "row": 1,
+        "frames": 8
+      },
+      "attack": {
+        "row": 2,
+        "frames": 6
+      },
+      "death": {
+        "row": 3,
+        "frames": 8
+      }
+    }
+  },
+  "abnormal": {
+    "cell": 256,
+    "anchor": [
+      87.0,
+      235.5
+    ],
+    "height": 182.9,
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4
+      },
+      "walk": {
+        "row": 1,
+        "frames": 8
+      },
+      "attack": {
+        "row": 2,
+        "frames": 6
+      },
+      "death": {
+        "row": 3,
+        "frames": 8
+      }
+    }
+  },
+  "armored": {
+    "cell": 256,
+    "anchor": [
+      87.0,
+      235.5
+    ],
+    "height": 182.9,
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4
+      },
+      "walk": {
+        "row": 1,
+        "frames": 8
+      },
+      "attack": {
+        "row": 2,
+        "frames": 6
+      },
+      "death": {
+        "row": 3,
+        "frames": 8
+      }
+    }
+  },
+  "colossal": {
+    "cell": 256,
+    "anchor": [
+      87.0,
+      235.5
+    ],
+    "height": 182.9,
+    "animations": {
+      "idle": {
+        "row": 0,
+        "frames": 4
+      },
+      "walk": {
+        "row": 1,
+        "frames": 8
+      },
+      "attack": {
+        "row": 2,
+        "frames": 6
+      },
+      "death": {
+        "row": 3,
+        "frames": 8
+      }
+    }
+  }
+}
